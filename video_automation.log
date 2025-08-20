@@ -1,0 +1,84 @@
+2025-06-06 04:19:19,209 - INFO - Generating new video prompts...
+2025-06-06 04:19:19,210 - INFO - Generating 5 video prompts with theme: nature
+2025-06-06 04:19:19,459 - INFO - Saved 5 prompts to video_prompts.xlsx
+2025-06-06 04:19:19,460 - INFO - Starting AI Video Generation Automation
+2025-06-06 04:19:19,483 - INFO - Found 3 pending prompts to process
+2025-06-06 04:19:19,483 - INFO - Setting up Chrome driver...
+2025-06-06 04:19:21,060 - INFO - Chrome driver initialized successfully
+2025-06-06 04:19:21,061 - INFO - Processing prompt 1/3
+2025-06-06 04:19:21,062 - INFO - Processing prompt 1 with model T2V-01: A serene waterfall cascading down moss-covered roc...
+2025-06-06 04:19:21,063 - INFO - Navigating to hailou.ai...
+2025-06-06 04:19:47,160 - INFO - Successfully loaded hailou.ai
+2025-06-06 04:19:47,254 - INFO - Inputting prompt using model T2V-01: A serene waterfall cascading down moss-covered roc...
+2025-06-06 04:20:07,728 - ERROR - Error inputting prompt: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7141bfea5+79173]
+	GetHandleVerifier [0x0x7ff7141bff00+79264]
+	(No symbol) [0x0x7ff713f79e5a]
+	(No symbol) [0x0x7ff713fd0586]
+	(No symbol) [0x0x7ff713fd083c]
+	(No symbol) [0x0x7ff714024247]
+	(No symbol) [0x0x7ff713ff89af]
+	(No symbol) [0x0x7ff71402100d]
+	(No symbol) [0x0x7ff713ff8743]
+	(No symbol) [0x0x7ff713fc14c1]
+	(No symbol) [0x0x7ff713fc2253]
+	GetHandleVerifier [0x0x7ff71448a2dd+3004797]
+	GetHandleVerifier [0x0x7ff71448472d+2981325]
+	GetHandleVerifier [0x0x7ff7144a3380+3107360]
+	GetHandleVerifier [0x0x7ff7141daa2e+188622]
+	GetHandleVerifier [0x0x7ff7141e22bf+219487]
+	GetHandleVerifier [0x0x7ff7141c8df4+115860]
+	GetHandleVerifier [0x0x7ff7141c8fa9+116297]
+	GetHandleVerifier [0x0x7ff7141af558+11256]
+	BaseThreadInitThunk [0x0x7ffa26c7e8d7+23]
+	RtlUserThreadStart [0x0x7ffa2777c5dc+44]
+
+2025-06-06 04:20:07,761 - INFO - Updated status for prompt 1: failed_input
+2025-06-06 04:20:07,762 - ERROR - Failed to process prompt 1
+2025-06-06 04:20:07,762 - INFO - Waiting 30 seconds before next prompt...
+2025-06-06 04:20:37,762 - INFO - Processing prompt 2/3
+2025-06-06 04:20:37,763 - INFO - Processing prompt 2 with model I2V-01-live: Ancient oak tree with sunlight filtering through i...
+2025-06-06 04:20:37,764 - INFO - Navigating to hailou.ai...
+2025-06-06 04:20:41,413 - INFO - Successfully loaded hailou.ai
+2025-06-06 04:20:41,482 - INFO - Inputting prompt using model I2V-01-live: Ancient oak tree with sunlight filtering through i...
+2025-06-06 04:21:01,948 - ERROR - Error inputting prompt: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff7141bfea5+79173]
+	GetHandleVerifier [0x0x7ff7141bff00+79264]
+	(No symbol) [0x0x7ff713f79e5a]
+	(No symbol) [0x0x7ff713fd0586]
+	(No symbol) [0x0x7ff713fd083c]
+	(No symbol) [0x0x7ff714024247]
+	(No symbol) [0x0x7ff713ff89af]
+	(No symbol) [0x0x7ff71402100d]
+	(No symbol) [0x0x7ff713ff8743]
+	(No symbol) [0x0x7ff713fc14c1]
+	(No symbol) [0x0x7ff713fc2253]
+	GetHandleVerifier [0x0x7ff71448a2dd+3004797]
+	GetHandleVerifier [0x0x7ff71448472d+2981325]
+	GetHandleVerifier [0x0x7ff7144a3380+3107360]
+	GetHandleVerifier [0x0x7ff7141daa2e+188622]
+	GetHandleVerifier [0x0x7ff7141e22bf+219487]
+	GetHandleVerifier [0x0x7ff7141c8df4+115860]
+	GetHandleVerifier [0x0x7ff7141c8fa9+116297]
+	GetHandleVerifier [0x0x7ff7141af558+11256]
+	BaseThreadInitThunk [0x0x7ffa26c7e8d7+23]
+	RtlUserThreadStart [0x0x7ffa2777c5dc+44]
+
+2025-06-06 04:21:02,009 - INFO - Updated status for prompt 2: failed_input
+2025-06-06 04:21:02,010 - ERROR - Failed to process prompt 2
+2025-06-06 04:21:02,010 - INFO - Waiting 30 seconds before next prompt...
+2025-06-06 04:21:32,011 - INFO - Processing prompt 3/3
+2025-06-06 04:21:32,012 - INFO - Processing prompt 3 with model I2V-01-live: Crystal clear lake reflecting snow-capped mountain...
+2025-06-06 04:21:32,013 - INFO - Navigating to hailou.ai...
+2025-06-06 04:21:35,783 - INFO - Successfully loaded hailou.ai
+2025-06-06 04:21:35,849 - INFO - Inputting prompt using model I2V-01-live: Crystal clear lake reflecting snow-capped mountain...
+2025-06-06 04:21:55,897 - ERROR - Error inputting prompt: 'NoneType' object has no attribute 'is_displayed'
+2025-06-06 04:21:55,993 - INFO - Updated status for prompt 3: failed_input
+2025-06-06 04:21:55,994 - ERROR - Failed to process prompt 3
+2025-06-06 04:21:55,994 - INFO - Automation completed. Successfully processed 0/3 prompts
+2025-06-06 04:21:58,465 - INFO - Browser closed
+2025-06-06 04:22:02,516 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000029483527610>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/3236ba6f73d5343f902c2ccccaba9a35
+2025-06-06 04:22:06,581 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000029483526850>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/3236ba6f73d5343f902c2ccccaba9a35
+2025-06-06 04:22:10,629 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x000002948349E2C0>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/3236ba6f73d5343f902c2ccccaba9a35
